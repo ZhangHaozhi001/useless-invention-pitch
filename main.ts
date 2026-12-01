@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-// SnoozeFuse: the alarm clock that snoozes itself when it hears you snoring.
+// SnoozeFuse: an alarm clock that snoozes itself the moment it hears you snoring.
 const OUTPUT_PATH = "/output/entry.txt";
 const PITCH =
   "Investors, meet SnoozeFuse, the alarm clock that hears you snoring and snoozes itself: nine extra minutes at a time, every morning, until your boss stops asking where you are.";
